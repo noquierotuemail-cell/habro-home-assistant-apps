@@ -1,8 +1,12 @@
-# HABRO Installer 0.1.53
+# HABRO Installer 0.1.54
 
 La instalación solo está terminada cuando la pantalla muestra **HABRO está listo**. El estado **Los archivos de HABRO están instalados y verificados** confirma la parte de archivos, pero puede quedar un único paso oficial para conectar EBRO Auto o HABRO Companion dentro de Home Assistant.
 
 Si el servidor de paquetes no responde, comprueba la conexión y realiza un único reintento explícito. Si HABRO rechaza un paquete porque no coincide con la publicación firmada, no reintentes: copia el registro de HABRO Installer y envíalo para revisar la publicación.
+
+## Antes de continuar
+
+Necesitas Home Assistant 2026.8.0 o posterior. Si ya tienes EBRO Auto instalado desde HACS o GitHub, configúralo en **Ajustes → Dispositivos y servicios**. Cuando esté cargado, el instalador ofrece **Instalar HABRO Companion** si falta. EBRO Auto se conserva y se actualiza desde su origen. Si ya tienes Companion, busca la actualización en **Ajustes → Actualizaciones**.
 
 ## Qué hace
 
@@ -58,7 +62,7 @@ Si el servidor de paquetes no responde, comprueba la conexión y realiza un úni
 La clasificación de la Fase 7 es informativa en esta versión. Todavía no publica botones ni endpoints nuevos para preparar o ejecutar una reparación a partir de esa decisión.
 
 
-Después de instalar y verificar los componentes, muestra **Configurar HABRO**, que abre el config flow oficial de EBRO en Home Assistant. Las credenciales se introducen únicamente allí; HABRO Installer no las lee, almacena ni registra. EBRO Auto 1.0.1 inicia después el flujo de HABRO Companion 0.3.32 con el `entry_id` exacto. El montaje de configuración es escribible porque Home Assistant no ofrece un montaje limitado a un subdirectorio, pero la única ruta admitida por el código transaccional es `/homeassistant/custom_components`.
+Después de instalar y verificar los componentes, muestra **Configurar HABRO**, que abre el config flow oficial de EBRO en Home Assistant. Las credenciales se introducen únicamente allí; HABRO Installer no las lee, almacena ni registra. EBRO Auto 1.2.1 inicia después el flujo de HABRO Companion 0.3.37 con el `entry_id` exacto. El montaje de configuración es escribible porque Home Assistant no ofrece un montaje limitado a un subdirectorio, pero la única ruta admitida por el código transaccional es `/homeassistant/custom_components`.
 
 ## Uso
 

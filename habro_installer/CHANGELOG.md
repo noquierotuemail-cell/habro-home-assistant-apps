@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.54
+
+- Instala EBRO Auto 1.2.1 y HABRO Companion 0.3.37 con Home Assistant 2026.8.0 o posterior.
+- Reconoce versiones de cuatro números como 0.3.36.4 y protege las versiones posteriores.
+- Conserva EBRO Auto cuando se instaló por separado. Si ya está cargado y falta Companion, permite añadir solo Companion.
+
 ## 0.1.53
 
 - Distingue una descarga no disponible de un paquete que no coincide con la publicación firmada, manteniendo privados los detalles internos.
